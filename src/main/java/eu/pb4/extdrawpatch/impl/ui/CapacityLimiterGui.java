@@ -64,7 +64,7 @@ public class CapacityLimiterGui extends AnvilInputGui {
         ItemStack itemStack = EMPTY.get().copy();
         itemStack.set(DataComponents.CUSTOM_NAME, Component.literal(current));
         itemStack.set(DataComponents.ITEM_NAME, Component.literal(""));
-        itemStack.set(DataComponents.TOOLTIP_DISPLAY, new TooltipDisplay(true, ReferenceSortedSets.emptySet()));
+        itemStack.set(DataComponents.TOOLTIP_DISPLAY, new TooltipDisplay(true, true, ReferenceSortedSets.emptySet()));
         this.setSlot(0, itemStack, (a, b, c, d) -> {
             this.wrappedMenu.setRemoteSlot(2, ItemStack.EMPTY);
         });
